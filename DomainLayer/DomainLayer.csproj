@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Domain layer: entities, value guards and domain exceptions only.
+    No EF Core / ASP.NET Core references: the domain stays independent.
+  -->
+  <PropertyGroup>
+    <RootNamespace>DomainLayer</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+</Project>

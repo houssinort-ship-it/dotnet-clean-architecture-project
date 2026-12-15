@@ -1,0 +1,40 @@
+@host = http://localhost:5074
+
+### Health check
+GET {{host}}/health
+
+### List all products
+GET {{host}}/api/products
+Accept: application/json
+
+### Get one product
+GET {{host}}/api/products/1
+Accept: application/json
+
+### Create a product
+POST {{host}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Mechanical Keyboard",
+  "description": "Hot-swappable, 75% layout",
+  "price": 129.99,
+  "stock": 15
+}
+
+### Update a product
+PUT {{host}}/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Laptop Pro",
+  "description": "High-end gaming laptop",
+  "price": 1650.00,
+  "stock": 8
+}
+
+### Delete a product
+DELETE {{host}}/api/products/1
+
+### OpenAPI document (development only)
+GET {{host}}/openapi/v1.json
